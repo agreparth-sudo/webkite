@@ -1,0 +1,25 @@
+HTTrack3.49-2+htsswf+htsjava launched on Sat, 27 Nov 2021 15:58:42 at http://reejo.me/lank/index-image.html +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -qwC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2A25000%f#f -F "Mozilla/4.5 (compatible; HTTrack 3.0x; Windows 98)" -%F "<!-- Mirrored from %s%s by HTTrack Website Copier/3.x [XR&CO'2014], %s -->" -%l "en, *" http://reejo.me/lank/index-image.html -O1 "G:\webkite\http___reejo.me_lank_index-image.html" +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+15:58:47	Warning: 	Note: due to reejo.me remote robots.txt rules, links beginning with these path will be forbidden: /wp-admin/ (see in the options to disable this)
+16:00:55	Warning: 	Retry after error 409 (Conflict) at link reejo.me/lank/assets/contact-form/js/validator.min.js (from reejo.me/lank/index-image.html)
+16:00:55	Warning: 	Retry after error 409 (Conflict) at link reejo.me/lank/assets/contact-form/js/form-scripts.js (from reejo.me/lank/index-image.html)
+16:00:55	Error: 	"Not Found" (404) at link reejo.me/lank/assets/css/fonts/glyphicons-halflings-regular.eot (from reejo.me/lank/assets/css/plugins/bootstrap.min.css)
+16:00:56	Error: 	"Not Found" (404) at link reejo.me/lank/assets/css/fonts/glyphicons-halflings-regular.eot? (from reejo.me/lank/assets/css/plugins/bootstrap.min.css)
+16:00:56	Error: 	"Not Found" (404) at link reejo.me/lank/assets/css/fonts/glyphicons-halflings-regular.woff2 (from reejo.me/lank/assets/css/plugins/bootstrap.min.css)
+16:00:56	Error: 	"Not Found" (404) at link reejo.me/lank/assets/css/fonts/glyphicons-halflings-regular.woff (from reejo.me/lank/assets/css/plugins/bootstrap.min.css)
+16:00:57	Error: 	"Not Found" (404) at link reejo.me/lank/assets/css/fonts/glyphicons-halflings-regular.ttf (from reejo.me/lank/assets/css/plugins/bootstrap.min.css)
+16:00:57	Error: 	"Not Found" (404) at link reejo.me/lank/assets/css/fonts/glyphicons-halflings-regular.svg (from reejo.me/lank/assets/css/plugins/bootstrap.min.css)
+16:01:04	Warning: 	Retry after error 409 (Conflict) at link reejo.me/lank/assets/contact-form/js/validator.min.js (from reejo.me/lank/index-image.html)
+16:01:04	Warning: 	Retry after error 409 (Conflict) at link reejo.me/lank/assets/contact-form/js/form-scripts.js (from reejo.me/lank/index-image.html)
+16:01:04	Error: 	"Not Found" (404) at link reejo.me/lank/assets/css/plugins/owl.video.play.png (from reejo.me/lank/assets/css/plugins/owl.carousel.min.css)
+16:01:05	Error: 	"Conflict" (409) after 2 retries at link reejo.me/lank/assets/contact-form/js/validator.min.js (from reejo.me/lank/index-image.html)
+16:01:06	Error: 	"Conflict" (409) after 2 retries at link reejo.me/lank/assets/contact-form/js/form-scripts.js (from reejo.me/lank/index-image.html)
+
+HTTrack Website Copier/3.49-2 mirror complete in 2 minutes 24 seconds : 70 links scanned, 56 files written (1995953 bytes overall) [2134341 bytes received at 14821 bytes/sec], 5.3 requests per connection
+(9 errors, 5 warnings, 0 messages)
